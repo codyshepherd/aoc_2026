@@ -1,0 +1,3 @@
+
+INPUT_DIRECTORY="inputs"
+INPUT_FILENAME_FSTRING="input-{}.txt"
