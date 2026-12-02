@@ -3,6 +3,7 @@ import importlib
 solutions_implemented = [
     ("1", {"reverse": True}),
     ("1", {"reverse": False}),
+    ("2", {}),
 ]
 
 
