@@ -5,6 +5,7 @@ solutions_implemented = [
     ("1", {"reverse": False}),
     ("2", {"max": False}),
     ("2", {"max": True}),
+    ("3", {}),
 ]
 
 
